@@ -9,7 +9,7 @@
 
 ## License & acquisition
 
-This project is **proprietary**. Production use, redistribution, and commercial deployment require a written commercial license or completed acquisition. See [LICENSE](./LICENSE) and [ACQUISITION.md](./ACQUISITION.md). Contact [@theworker02](https://github.com/theworker02).
+The MIT License permits production use, redistribution and commercial deployment. See [LICENSE](./LICENSE) and [ACQUISITION.md](./ACQUISITION.md). Contact [@theworker02](https://github.com/theworker02).
 
 
 <p align="center">
@@ -152,7 +152,7 @@ dart run scripts/verify.dart --skip-publish
 
 ## License
 
-**Source-available proprietary** â€” evaluation under [LICENSE](./LICENSE); commercial / production use via [COMMERCIAL.md](./COMMERCIAL.md). See [LICENSE_TRANSITION_NOTICE.md](./LICENSE_TRANSITION_NOTICE.md) and [NOTICE](./NOTICE).
+**MIT** — commercial and production use are permitted under [LICENSE](./LICENSE). For optional agreements, see [COMMERCIAL.md](./COMMERCIAL.md). See the historical [LICENSE_TRANSITION_NOTICE.md](./LICENSE_TRANSITION_NOTICE.md) and [NOTICE](./NOTICE).
 
 ## Acquisition diligence
 
